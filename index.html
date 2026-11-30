@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secret Scanner | Cyber Security</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🔐 Secret Scanner</h1>
+        <p>Detect exposed secrets in your source code</p>
+    </header>
+
+    <main>
+        <section class="scanner">
+            <h2>Source Code Scanner</h2>
+
+            <p>Paste your source code below:</p>
+
+            <textarea id="codeInput"
+                placeholder="Paste your code here..."></textarea>
+
+            <button onclick="scanCode()">Scan Code</button>
+
+            <button class="clear-btn" onclick="clearCode()">
+                Clear
+            </button>
+
+            <div id="results">
+                <h3>Scan Results</h3>
+                <p>Your scan results will appear here.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Cyber Security Project | Secret Scanner</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
